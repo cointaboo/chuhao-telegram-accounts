@@ -171,13 +171,14 @@ Telegram 账号这个市场，信息差主要在"号的实际状态"上：同一
 - [挑 Telegram 号，先看这四点再谈价格](https://chuhao.shop/guide/how-to-choose-telegram-account.html)
 - [2026 Telegram 号登不上、收不到登录码怎么找回](https://chuhao.shop/guide/telegram-account-recovery.html)
 - [2026 Telegram 登录设备与活跃会话怎么查看和清理](https://chuhao.shop/guide/telegram-device-sessions.html)
-- [Telegram 号怎么选：号龄 / 区号 / 带邮箱 三维度对照（78 款真实价格）](https://chuhao.shop/guide/tg-account-how-to-choose.html)
+- [Telegram 会员怎么送给别人：送礼、代开与到账全流程](https://chuhao.shop/guide/telegram-premium-gift.html)
+- [Telegram 号怎么选：号龄 / 区号 / 带邮箱 三维度对照（75 款真实价格）](https://chuhao.shop/guide/tg-account-how-to-choose.html)
 - [十分钟做完这三步，号才真正是你的](https://chuhao.shop/guide/tg-account-safety.html)
 - [Telegram 买号哪个平台靠谱？5 个能当场验的硬指标](https://chuhao.shop/guide/tg-buy-platform-compare.html)
 - [TG 频道成员增长怎么选？按「不掉天数」分档（28 款真实价格）](https://chuhao.shop/guide/tg-channel-member-growth.html)
+- [Telegram 帖子浏览量怎么提升：单帖数据低的原因与取舍](https://chuhao.shop/guide/tg-post-views-boost.html)
 
 > 本区块由脚本自动维护（站内新增攻略会自动补入），手工改动会在下次同步时被覆盖。
 <!-- AUTO:EXTRA:END -->
 <!-- AUTO:END -->
-
 - 相关主题：[ai-account-playbook](https://github.com/cointaboo/ai-account-playbook) · [apple-id-notes](https://github.com/cointaboo/apple-id-notes) · [telegram-account-notes](https://github.com/cointaboo/telegram-account-notes) · [payment-topup-notes](https://github.com/cointaboo/payment-topup-notes) · [overseas-account-buying-guide](https://github.com/cointaboo/overseas-account-buying-guide) · [account-guide-mcp](https://github.com/cointaboo/account-guide-mcp)
